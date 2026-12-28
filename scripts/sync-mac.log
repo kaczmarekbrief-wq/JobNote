@@ -102,3 +102,10 @@ error: failed to push some refs to 'github.com:kaczmarekbrief-wq/JobNote.git'
 [Fri Dec 11 09:36:25 CET 2026] sync-watch-mac uruchomiony
 [Fri Dec 18 08:27:43 CET 2026] sync-watch-mac uruchomiony
 [Wed Dec 23 10:42:36 CET 2026] sync-watch-mac uruchomiony
+fatal: Unable to create '/Users/marcinszostak/shared/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
