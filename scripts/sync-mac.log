@@ -109,3 +109,11 @@ an editor opened by 'git commit'. Please make sure all processes
 are terminated then try again. If it still fails, a git process
 may have crashed in this repository earlier:
 remove the file manually to continue.
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+To github.com:kaczmarekbrief-wq/JobNote.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 9d3de3629ebde4b242969f53dc5d902b583f7a97 but expected 6f62ba5b62193cb4b0fd05237c9e6574229f22f8)
+error: failed to push some refs to 'github.com:kaczmarekbrief-wq/JobNote.git'
